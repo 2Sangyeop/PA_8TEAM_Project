@@ -1,0 +1,13 @@
+001,리그매니저,-,Used
+002,팀감독,전북,Available
+003,팀감독,대전,Used
+004,팀감독,김천,Available
+005,팀감독,포항,Available
+006,팀감독,서울,Available
+007,팀감독,강원,Available
+008,팀감독,안양,Available
+009,팀감독,광주,Available
+010,팀감독,울산,Available
+011,팀감독,수원FC,Available
+012,팀감독,제주,Available
+013,팀감독,대구,Available

@@ -1,0 +1,7 @@
+﻿  main.c
+C:\Users\user\Desktop\영어교육과 3-2\프로그래밍II\PA_8TEAM_축구리그관리프로그램\PA_8TEAM_축구리그관리프로그램\main.c(377,11): warning C4101: 'fields' :참조되지 않은 지역 변수입니다.
+C:\Users\user\Desktop\영어교육과 3-2\프로그래밍II\PA_8TEAM_축구리그관리프로그램\PA_8TEAM_축구리그관리프로그램\main.c(546,12): warning C4566: 유니버설 문자 이름 '\u00A0'(으)로 표현되는 문자는 현재 코드 페이지(949)에서 표현할 수 없습니다.
+C:\Users\user\Desktop\영어교육과 3-2\프로그래밍II\PA_8TEAM_축구리그관리프로그램\PA_8TEAM_축구리그관리프로그램\main.c(576,20): warning C4566: 유니버설 문자 이름 '\u00A0'(으)로 표현되는 문자는 현재 코드 페이지(949)에서 표현할 수 없습니다.
+C:\Users\user\Desktop\영어교육과 3-2\프로그래밍II\PA_8TEAM_축구리그관리프로그램\PA_8TEAM_축구리그관리프로그램\main.c(581,17): warning C4566: 유니버설 문자 이름 '\u00A0'(으)로 표현되는 문자는 현재 코드 페이지(949)에서 표현할 수 없습니다.
+C:\Users\user\Desktop\영어교육과 3-2\프로그래밍II\PA_8TEAM_축구리그관리프로그램\PA_8TEAM_축구리그관리프로그램\main.c(854,51): warning C4090: '함수': 'const' 한정자가 서로 다릅니다.
+  PA_8TEAM_축구리그관리프로그램.vcxproj -> C:\Users\user\Desktop\영어교육과 3-2\프로그래밍II\PA_8TEAM_축구리그관리프로그램\x64\Debug\PA_8TEAM_축구리그관리프로그램.exe
